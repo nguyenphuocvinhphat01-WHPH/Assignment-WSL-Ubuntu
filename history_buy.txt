@@ -1,0 +1,9 @@
+[2026-08-09 13:21:59] Nguoi thuc hien: Le minh Chi | Hanh dong: Mua hang | San pham: apple | So luong: 125
+[2026-08-09 15:06:08] Nguoi thuc hien: Khach_Hang_1 | Hanh dong: Mua hang (Thread) | San pham: applewatch | So luong: 1
+[2026-08-09 15:06:08] Nguoi thuc hien: Khach_Hang_2 | Hanh dong: Mua hang (Thread) | San pham: applewatch | So luong: 1
+[2026-08-09 15:06:08] Nguoi thuc hien: Khach_Hang_3 | Hanh dong: Mua hang (Thread) | San pham: applewatch | So luong: 1
+[2026-08-09 15:06:08] Nguoi thuc hien: Khach_Hang_4 | Hanh dong: Mua hang (Thread) | San pham: applewatch | So luong: 1
+[2026-08-09 15:06:08] Nguoi thuc hien: Khach_Hang_5 | Hanh dong: Mua hang (Thread) | San pham: applewatch | So luong: 1
+[2026-08-09 15:43:29] Nguoi thuc hien: lemon= jus | Hanh dong: Mua hang (Multi-thread) | San pham: apple | So luong: 300
+[2026-08-09 15:43:29] Nguoi thuc hien: apple watch lemon | Hanh dong: Mua hang (Multi-thread) | San pham: apple | So luong: 0
+[2026-08-09 15:43:29] Nguoi thuc hien: watch | Hanh dong: Mua hang (Multi-thread) | San pham: yoyo | So luong: 55
